@@ -3,3 +3,4 @@ This is my passion project - maybe my 7-8th attempt at a full compiler and vm pr
 I will add syntax plans soon.
 
 This project was started on 29 **August 2025**
+This is open source, but please abide by the MIT license if you decide to do anything with this.
