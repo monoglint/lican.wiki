@@ -1,5 +1,5 @@
 # Running Lican
-After compiling lican and putting the .exe somewhere, ensure that your system environment variables has a global path to the out folder.
+After compiling lican and putting the .exe somewhere, ensure that your system environment variables has a global path to the folder that contains the executable.
 
 **Then, run:**
 `lican build PATH_TO_PROJECT_FOLDER ENTRY_POINT_FILE_NAME PATH_TO_OUT_FOLDER <FLAGS>`
