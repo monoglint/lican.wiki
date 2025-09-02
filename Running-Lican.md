@@ -1,0 +1,16 @@
+# Running Lican
+After compiling lican and putting the .exe somewhere, ensure that your system environment variables has a global path to the out folder.
+
+**Then, run:**
+`lican build PATH_TO_PROJECT_FOLDER ENTRY_POINT_FILE_NAME PATH_TO_OUT_FOLDER <FLAGS>`
+
+**Here is an example:**
+`lican build C:\Users\user\Documents\lican_projects\liproj main.lican C:\Users\user\Documents\lican_projects\liproj\out -tl`
+
+**Some flags you can add are:**
+* -t - Dump the token list.
+* -a - Dump the ast.
+* -l - Dump the logs (Errors, warnings, etc.)
+
+> [!WARNING]
+> Please note that not even the parser is finished yet. Lican projects are a long ways away from being compilable.
