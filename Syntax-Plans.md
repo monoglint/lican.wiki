@@ -15,6 +15,12 @@ var x: u8 = 32
 var x = 32 # implicit typing
 ```
 
+### Variable Qualifiers
+```
+const x: u8 = 32
+static x: u8 = 32
+```
+
 ### Functions
 ```
 dec print(x: string): nil {
