@@ -11,6 +11,7 @@ After compiling lican and putting the .exe somewhere, ensure that your system en
 * -t - Dump the token list.
 * -a - Dump the ast.
 * -l - Dump the logs (Errors, warnings, etc.)
+* -c - Dump the amount of time it takes each stage of the compiler to run.
 
 > [!WARNING]
 > Please note that not even the parser is finished yet. Lican projects are a long ways away from being compilable.
