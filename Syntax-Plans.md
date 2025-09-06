@@ -11,8 +11,8 @@ comment *#
 
 ### Variables
 ```
-var x: u8 = 32
-var x = 32 # implicit typing
+dec x: u8 = 32
+dec x = 32 # implicit typing
 ```
 
 ### Variable Qualifiers
