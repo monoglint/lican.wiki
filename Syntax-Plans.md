@@ -1,0 +1,54 @@
+u8, u16, u32, u64
+i8, i16, i32, i64
+f32, f64, bool, nil
+
+### Comments
+```
+# comment
+#* multiline
+comment *#
+```
+
+### Variables
+```
+var x: u8 = 32
+var x = 32 # implicit typing
+```
+
+### Functions
+```
+dec print(x: string): nil {
+    io::write(x)
+}
+
+dec print(x: string) {
+    io::write(x)
+}
+```
+
+### While
+```
+while x > 3 {
+    break
+    continue
+}
+else {
+    io::write("The while condition failed on its first attempt, so this block is running.")
+}
+```
+
+### For
+#### Stop being lazy. Just do this.
+```
+var i = 0
+while i < 3 {
+    i++
+}
+```
+
+### If
+```
+if x < 6 {
+
+}
+```
