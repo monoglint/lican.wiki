@@ -58,3 +58,8 @@ if x < 6 {
 
 }
 ```
+
+### Ternary Expressions
+```
+dec category = age < 18 ? "minor" : "adult 
+```
