@@ -35,6 +35,4 @@ cxx::void main() {
 fn main() {
     println!("Hello world");
 }
-
-
-``
+```
