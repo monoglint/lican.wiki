@@ -27,3 +27,14 @@ cxx::void main() {
     cxx::translate("cout").append("Hello world" + cxx::translate("endl"))
 }
 ```
+
+## 3. Syntax Packs
+```
+#load "rust"
+
+fn main() {
+    println!("Hello world");
+}
+
+
+``
