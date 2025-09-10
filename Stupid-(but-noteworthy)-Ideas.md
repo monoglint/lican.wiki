@@ -1,4 +1,4 @@
-## 1. Give the user the ability to change lexer keywords.
+## 1. Give the user the ability to change lexer keywords
 
 ```
 try {
@@ -20,7 +20,7 @@ find_out {
 }
 ```
 
-## 2. c++ compiler library
+## 2. C++ standard library
 ```
 cxx::void main() {
     cxx::load_symbols("iostream")
