@@ -1,4 +1,4 @@
-## Give the user the ability to change lexer keywords.
+## 1. Give the user the ability to change lexer keywords.
 
 ```
 try {
