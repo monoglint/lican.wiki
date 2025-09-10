@@ -61,5 +61,5 @@ if x < 6 {
 
 ### Ternary Expressions
 ```
-dec category = age < 18 ? "minor" : "adult 
+dec category = age < 18 ? "minor" : "adult"
 ```
