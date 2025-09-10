@@ -1,1 +1,1 @@
-To build lican, ensure that you have msys64, and compile with g++. Check CMakePresets.json for version information.
+To build lican, ensure that you have ming2, and compile with g++. Check CMakePresets.json for version information.
