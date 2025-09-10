@@ -9,7 +9,7 @@ catch {
 }
 ```
 
-becomes
+can become
 
 ```
 fuck_around {
