@@ -1,1 +1,0 @@
-To build lican, ensure that you have ming2, and compile with g++. Check CMakePresets.json for version information.
