@@ -1,4 +1,3 @@
-# Post Compilation
 After compiling lican and putting the .exe somewhere, ensure that your system environment variables thingy has a global path to the folder that contains the executable.
 
 **Then, run:**
