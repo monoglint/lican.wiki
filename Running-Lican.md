@@ -2,10 +2,18 @@
 After compiling lican and putting the .exe somewhere, ensure that your system environment variables thingy has a global path to the folder that contains the executable.
 
 **Then, run:**
-`lican build PATH_TO_PROJECT_FOLDER ENTRY_POINT_FILE_NAME PATH_TO_OUT_FOLDER <FLAGS>`
+`lican build ENTRY_POINT_FILE_NAME PATH_TO_OUT_FOLDER <FLAGS>`
 
 **Here is an example:**
-`lican build C:\Users\user\Documents\lican_projects\liproj main.lican C:\Users\user\Documents\lican_projects\liproj\out -tl`
+```
+cd PATH\TO\PROJECT
+lican build main.lican out -tl
+
+        ^       ^       ^   ^
+       cmd    entry     | flags
+                        |  
+                  output folder
+```
 
 **Some flags you can add are:**
 * -t - Dump the token list.
