@@ -15,20 +15,24 @@ dec x: u8 = 32
 dec x = 32 # implicit typing
 ```
 
-### Variable Qualifiers
+### Type Qualifiers
 ```
-const x: u8 = 32
-static x: u8 = 32
+x: const u8 = 32
+
+(pre) @ = pointer to
+(pos) & = lvalue ref
+(pos) && = rvalue ref
+(pre) const
 ```
 
 ### Functions
 ```
-dec print(x: string): nil {
-    io::write(x)
+dec print(x: string): void {
+    io..write(x)
 }
 
 dec print(x: string) {
-    io::write(x)
+    io..write(x)
 }
 ```
 
@@ -39,14 +43,14 @@ while x > 3 {
     continue
 }
 else {
-    io::write("The while condition failed on its first attempt, so this block is running.")
+    io..write("The while condition failed on its first attempt, so this block is running.")
 }
 ```
 
 ### For
 #### Stop being lazy. Just do this.
 ```
-var i = 0
+dec i = 0
 while i < 3 {
     i++
 }
