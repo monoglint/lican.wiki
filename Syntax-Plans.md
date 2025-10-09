@@ -4,15 +4,15 @@ f32, f64, bool, nil
 
 ### Comments
 ```
-# comment
-#* multiline
-comment *#
+; comment
+;; multiline
+comment ;;
 ```
 
 ### Variables
 ```
 dec x: u8 = 32
-dec x = 32 # implicit typing
+dec x = 32 ; implicit typing
 ```
 
 ### Type Qualifiers
@@ -65,5 +65,5 @@ if x < 6 {
 
 ### Ternary Expressions
 ```
-dec category = age < 18 ? "minor" : "adult"
+dec x = condition ? 5 : 3
 ```
